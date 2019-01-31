@@ -1,1 +1,5 @@
 Welcome to the vw-cdc-emulator wiki!
+
+..toctree::
+  :maxdepth: 2
+   
