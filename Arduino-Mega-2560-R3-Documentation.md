@@ -3,7 +3,7 @@ Documentation and other relevant information to the ATmega 2560 board.
 ### Software
 
  - [PlatformIO SDK](https://platformio.org/)
- - [`avr/iomxx0_1.h`](https://gist.github.com/naftulikay/9e881057b9c1b389ca7dc4a0dcbed76a#file-iomxx0_1-h)
+ - [Register Definitions: `avr/iomxx0_1.h`](https://gist.github.com/naftulikay/9e881057b9c1b389ca7dc4a0dcbed76a#file-iomxx0_1-h)
 
 ### Packages
 
