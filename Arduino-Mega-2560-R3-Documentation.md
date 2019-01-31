@@ -1,5 +1,9 @@
 Documentation and other relevant information to the ATmega 2560 board.
 
+### Software
+
+ - [PlatformIO SDK](https://platformio.org/)
+
 ### Packages
 
  - [Ubuntu 16.04 Xenial `avr-libc` Package](https://packages.ubuntu.com/xenial/all/avr-libc/filelist)
