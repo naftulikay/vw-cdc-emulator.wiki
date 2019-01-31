@@ -3,3 +3,4 @@ Welcome to the vw-cdc-emulator wiki!
 ..toctree::
   :maxdepth: 2
    
+  Arduino Mega 2560 R3 Documentation
