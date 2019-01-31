@@ -10,9 +10,10 @@ Documentation and other relevant information to the ATmega 2560 board.
  - [Ubuntu 16.04 Xenial `gcc-avr` Package](https://packages.ubuntu.com/xenial/all/gcc-avr/filelist)
 
 ### Diagrams
-
- - [ATmega2560 R3 Schematic (PDF)](https://content.arduino.cc/assets/MEGA2560_Rev3e_sch.pdf)
+ - [ATmega2560 Datasheet (PDF)](http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-2549-8-bit-AVR-Microcontroller-ATmega640-1280-1281-2560-2561_datasheet.pdf)
  - [ATmega2560 R3 Pin Mapping](https://www.arduino.cc/en/Hacking/PinMapping2560) ([PNG](https://www.arduino.cc/en/uploads/Hacking/PinMap2560big.png))
+ - [ATmega2560 R3 Schematic (PDF)](https://content.arduino.cc/assets/MEGA2560_Rev3e_sch.pdf)
+
 
 ### Store
 
