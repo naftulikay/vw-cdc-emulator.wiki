@@ -1,0 +1,62 @@
+The upstream example is hosted [here](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c).
+
+#### Named/Used Registers
+
+Here is a list of all memory-mapped I/O registers used in the upstream example:
+
+ - `CS11`:
+   - [`VAG_CDC.c:184`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L184)
+ - `DDB4`
+   - [`VAG_CDC.c:172`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L172)
+ - `DDRA`
+   - [`VAG_CDC.c:164`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L164)
+ - `DDRB`
+   - [`VAG_CDC.c:172`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L172)
+ - `GICR`
+   - [`VAG_CDC.c:184`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L184)
+ - `INT0`
+   - [`VAG_CDC.c:185`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L185)
+ - `INT1`
+   - [`VAG_CDC.c:185`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L185)
+ - `ISC00`
+   - [`VAG_CDC.c:186`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L186)
+ - `ISC10`
+   - [`VAG_CDC.c:186`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L186)
+ - `MCUCR`
+   - [`VAG_CDC.c:186`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L186)
+ - `PA0`
+   - [`VAG_CDC.c:18`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L18)
+ - `PB5`
+   - [`VAG_CDC.c:172`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L172)
+ - `PB7`
+   - [`VAG_CDC.c:172`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L172)
+ - `PD2`
+   - [`VAG_CDC.c:19`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L19)
+ - `PD3`
+   - [`VAG_CDC.c:20`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L20)
+ - `PIND`
+   - [`VAG_CDC.c:21`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L21)
+   - [`VAG_CDC.c:116`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L116)
+ - `PORTA`
+   - [`VAG_CDC.c:125`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L125)
+   - [`VAG_CDC.c:127`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L127)
+   - [`VAG_CDC.c:190`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L190)
+   - [`VAG_CDC.c:195`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L195)
+ - `PORTD`
+   - [`VAG_CDC.c:167`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L167)
+ - `SPCR`
+   - [`VAG_CDC.c:179`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L179)
+ - `SPDR`
+   - [`VAG_CDC.c:134`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L134)
+   - [`VAG_CDC.c:136`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L136)
+ - `SPIF`
+   - [`VAG_CDC.c:135`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L135)
+ - `SPSR`
+   - [`VAG_CDC.c:135`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L135)
+   - [`VAG_CDC.c:181`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L181)
+ - `TCCR1B`
+   - [`VAG_CDC.c:184`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L184)
+ - `TCNT1`
+   - [`VAG_CDC.c:70`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L70)
+   - [`VAG_CDC.c:74`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L74)
+   - [`VAG_CDC.c:109-110`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L109-L110)
