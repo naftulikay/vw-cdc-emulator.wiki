@@ -4,7 +4,7 @@ The upstream example is hosted [here](https://gist.github.com/naftulikay/ddad3ab
 
 Here is a list of all memory-mapped I/O registers used in the upstream example:
 
- - `CS11`:
+ - `CS11` [(def)](https://gist.github.com/naftulikay/9e881057b9c1b389ca7dc4a0dcbed76a#file-iomxx0_1-h-L716):
    - [`VAG_CDC.c:184`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L184)
  - `DDB4`
    - [`VAG_CDC.c:172`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L172)
