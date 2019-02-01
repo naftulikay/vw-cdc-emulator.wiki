@@ -6,11 +6,11 @@ Here is a list of all memory-mapped I/O registers used in the upstream example:
 
  - `CS11` [(def)](https://gist.github.com/naftulikay/9e881057b9c1b389ca7dc4a0dcbed76a#file-iomxx0_1-h-L716):
    - [`VAG_CDC.c:184`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L184)
- - `DDB4`
+ - `DDB4` [(def)](https://gist.github.com/naftulikay/9e881057b9c1b389ca7dc4a0dcbed76a#file-iomxx0_1-h-L98)
    - [`VAG_CDC.c:172`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L172)
- - `DDRA`
+ - `DDRA` [(def)](https://gist.github.com/naftulikay/9e881057b9c1b389ca7dc4a0dcbed76a#file-iomxx0_1-h-L64)
    - [`VAG_CDC.c:164`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L164)
- - `DDRB`
+ - `DDRB` [(def)](https://gist.github.com/naftulikay/9e881057b9c1b389ca7dc4a0dcbed76a#file-iomxx0_1-h-L94)
    - [`VAG_CDC.c:172`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L172)
  - `GICR`
    - [`VAG_CDC.c:184`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L184)
