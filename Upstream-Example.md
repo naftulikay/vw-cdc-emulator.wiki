@@ -16,47 +16,47 @@ Here is a list of all memory-mapped I/O registers used in the upstream example:
    - [`VAG_CDC.c:184`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L184)
  - `INT0` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L326)
    - [`VAG_CDC.c:185`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L185)
- - `INT1`
+ - `INT1` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L325)
    - [`VAG_CDC.c:185`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L185)
- - `ISC00`
+ - `ISC00` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L544)
    - [`VAG_CDC.c:186`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L186)
- - `ISC10`
+ - `ISC10` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L542)
    - [`VAG_CDC.c:186`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L186)
- - `MCUCR`
+ - `MCUCR` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L443)
    - [`VAG_CDC.c:186`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L186)
- - `PA0`
+ - `PA0` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L87)
    - [`VAG_CDC.c:18`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L18)
- - `PB5`
+ - `PB5` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L112)
    - [`VAG_CDC.c:172`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L172)
- - `PB7`
+ - `PB7` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L110)
    - [`VAG_CDC.c:172`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L172)
- - `PD2`
+ - `PD2` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L175)
    - [`VAG_CDC.c:19`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L19)
- - `PD3`
+ - `PD3` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L174)
    - [`VAG_CDC.c:20`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L20)
- - `PIND`
+ - `PIND` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L149)
    - [`VAG_CDC.c:21`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L21)
    - [`VAG_CDC.c:116`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L116)
- - `PORTA`
+ - `PORTA` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L79)
    - [`VAG_CDC.c:125`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L125)
    - [`VAG_CDC.c:127`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L127)
    - [`VAG_CDC.c:190`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L190)
    - [`VAG_CDC.c:195`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L195)
- - `PORTD`
+ - `PORTD` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L169)
    - [`VAG_CDC.c:167`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L167)
- - `SPCR`
+ - `SPCR` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L387)
    - [`VAG_CDC.c:179`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L179)
- - `SPDR`
+ - `SPDR` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L402)
    - [`VAG_CDC.c:134`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L134)
    - [`VAG_CDC.c:136`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L136)
- - `SPIF`
+ - `SPIF` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L398)
    - [`VAG_CDC.c:135`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L135)
- - `SPSR`
+ - `SPSR` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L397)
    - [`VAG_CDC.c:135`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L135)
    - [`VAG_CDC.c:181`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L181)
- - `TCCR1B`
+ - `TCCR1B` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L715)
    - [`VAG_CDC.c:184`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L184)
- - `TCNT1`
+ - `TCNT1` [(def)](https://gist.github.com/naftulikay/4deaeb38ad776341f5f06497e0af8825#file-avr-iomxx0_1-h-L732)
    - [`VAG_CDC.c:70`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L70)
    - [`VAG_CDC.c:74`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L74)
    - [`VAG_CDC.c:109-110`](https://gist.github.com/naftulikay/ddad3abe90310da2d4769531a92f0dcc#file-vag_cdc-c-L109-L110)
