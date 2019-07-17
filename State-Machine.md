@@ -1,7 +1,5 @@
 The upstream C/C++ is fairly complicated in its implementation details, which have been investigated in depth. This document attempts to break down the implementation details into different stages and states.
 
-# State Machine
-
 ## :battery: Powered Off
 
 The initial state before execution begins.
@@ -20,11 +18,27 @@ Transitions to:
 
 ## :computer: Hardware Initialization
 
-Configures the CPU, UART, SPI, register interrupts, enable interrupts, initialize head unit with idle/load disc/idle commands.
+Configures the Arduino CPU, UART, SPI, register interrupts, enable interrupts.
 
 Transitions to:
 
- - :computer: Hardware Initialization, when unable to inita
- - :computer: Main Loop
+ - :computer: Head Unit Initialization
 
-## :computer: Main Loop
+## :computer: Head Unit Initialization
+
+After initializing the Arduino hardware, if the head-unit is connected, three commands are sent to the head-unit with a slight delay between them:
+
+ - Send Command: CD changer idle.
+ - Sleep: 10 milliseconds.
+ - Send Command: Load disc.
+ - Sleep: 100 milliseconds.
+ - Send Command: CD changer idle.
+
+If the head-unit is not on and connected, presumably this part will block trying to bang bits.
+
+After this succeeds, transition to main loop.
+
+Transitions to:
+
+ - :computer: :repeat: Head Unit Initialization
+ - :computer: Main Loop
