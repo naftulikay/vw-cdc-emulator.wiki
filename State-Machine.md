@@ -12,6 +12,15 @@ The upstream C/C++ is fairly complicated in its implementation details, which ha
  - :arrow_left: : Interrupt `INT0` (Head-Unit Data Input)
  - :arrow_right: : Interrupt `INT1` (UART Events)
 
+A generic state workflow looks like this:
+
+ - power off :point_right: power on
+ - power on :point_right: hardware initialization
+ - hardware initialization :point_right: head-unit initialization
+ - head-unit initialization :point_right: send/receive commands
+
+Interrupts usually happen during the send/receive loop.
+
 ---
 
 **Definition of Terms**
