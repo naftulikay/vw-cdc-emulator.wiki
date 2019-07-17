@@ -25,5 +25,6 @@ FIXME
 # State Machine
 
  - :battery: Powered Off :point_right:
-  - :battery: Powered On
+   - Transitions:
+    - :battery: Powered On
  - :battery: Powered On :point_right:
