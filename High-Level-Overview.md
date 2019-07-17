@@ -24,7 +24,19 @@ FIXME
 
 # State Machine
 
- - :battery: Powered Off :point_right:
-   - Transitions:
-    - :battery: Powered On
- - :battery: Powered On :point_right:
+## :battery: Powered Off
+
+The initial state before execution begins.
+
+Transitions to:
+
+ - :battery: Powered On
+
+## :battery: Powered On
+
+Execution begins in the `main` method.
+
+Transitions to:
+
+ - :computer: Hardware Initialization
+
