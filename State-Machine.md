@@ -1,5 +1,11 @@
 The upstream C/C++ is fairly complicated in its implementation details, which have been investigated in depth. This document attempts to break down the implementation details into different stages and states.
 
+**Defined States**
+
+ - :battery: Powered Off
+ - :battery: Powered On
+ - :computer: Hardware Initializatino
+
 ## :battery: Powered Off
 
 The initial state before execution begins.
