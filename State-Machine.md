@@ -6,11 +6,9 @@ The upstream C/C++ is fairly complicated in its implementation details, which ha
  - :battery: Powered On
  - :computer: Hardware Initialization
  - :computer: Head-Unit Initialization 
- - :computer: Main Loop
-   - :computer: Send Command to Head-Unit
-   - :computer: Receive Command from Head-Unit
- - :computer: Interrupt `INT0` (Head-Unit Data Input)
- - :computer: Interrupt `INT1` (UART Events)
+ - :left_right_arrow: : Send/Receive
+ - :arrow_left: : Interrupt `INT0` (Head-Unit Data Input)
+ - :arrow_right: : Interrupt `INT1` (UART Events)
 
 ## :battery: Powered Off
 
@@ -53,3 +51,4 @@ After this succeeds, transition to main loop.
 Transitions to:
 
  - :computer: Head Unit Initialization :repeat: (if unable to initialize)
+ - :computer: Main Loop
