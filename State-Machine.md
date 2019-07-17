@@ -4,7 +4,13 @@ The upstream C/C++ is fairly complicated in its implementation details, which ha
 
  - :battery: Powered Off
  - :battery: Powered On
- - :computer: Hardware Initializatino
+ - :computer: Hardware Initialization
+ - :computer: Head-Unit Initialization 
+ - :computer: Main Loop
+   - :computer: Send Command to Head-Unit
+   - :computer: Receive Command from Head-Unit
+ - :computer: Interrupt `INT0` (Head-Unit Data Input)
+ - :computer: Interrupt `INT1` (UART Events)
 
 ## :battery: Powered Off
 
