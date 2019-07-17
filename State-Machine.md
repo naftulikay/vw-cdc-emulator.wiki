@@ -40,5 +40,5 @@ After this succeeds, transition to main loop.
 
 Transitions to:
 
- - :computer: :repeat: Head Unit Initialization
+ - :computer: Head Unit Initialization :repeat:
  - :computer: Main Loop
