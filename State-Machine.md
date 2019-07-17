@@ -32,9 +32,9 @@ Configures the Arduino CPU, UART, SPI, register interrupts, enable interrupts.
 
 Transitions to:
 
- - :computer: Head Unit Initialization
+ - :satellite: Head Unit Initialization
 
-## :computer: Head Unit Initialization
+## :satellite: Head Unit Initialization
 
 After initializing the Arduino hardware, if the head-unit is connected, three commands are sent to the head-unit with a slight delay between them:
 
