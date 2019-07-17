@@ -40,3 +40,13 @@ Transitions to:
 
  - :computer: Hardware Initialization
 
+## :computer: Hardware Initialization
+
+Configures the CPU, UART, SPI, register interrupts, enable interrupts, initialize head unit with idle/load disc/idle commands.
+
+Transitions to:
+
+ - :computer: Hardware Initialization, when unable to inita
+ - :computer: Main Loop
+
+## :computer: Main Loop
